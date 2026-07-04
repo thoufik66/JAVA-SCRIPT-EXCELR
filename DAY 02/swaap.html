@@ -1,0 +1,35 @@
+
+<html lang="en">
+<head>
+    <title>JavaScript</title>
+    
+</head>
+<body>
+    <h1 id="result">Show Result Here</h1>
+
+    <script>
+        let x = 10;
+        let y = 20; 
+        let temp = 0;
+
+        let result = "Before Swapping / Interchanging <br/>";
+        result += "x = " + x + ", y = " + y + "<br/><br/>";
+
+        temp = x;
+        x = y;
+        y = temp;
+        result += "After Swapping / Interchanging <br/>";
+        result += "x = " + x + ", y = " + y + "<br/><br/>";
+        
+        x = x + y;
+        y = x - y;
+        x = x - y;
+        result += "After Swapping / Interchanging <br/>";
+        result += "x = " + x + ", y = " + y + "<br/><br/>";
+
+        document.getElementById("result").innerHTML = result;
+    </script>    
+</body>
+</html>
+
+

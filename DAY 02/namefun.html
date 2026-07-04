@@ -1,0 +1,22 @@
+<html lang="en">
+<head>
+    <title>JavaScript</title>
+     <script>
+        function myfun(){
+        let uname=document.getElementById("username").value;
+
+        document.getElementById("result").innerHTML = "Welcome "+ uname +"!";
+    }
+    
+    </script>    
+</head>
+
+<body>
+    <h1 id="result">Show Result Here</h1>
+    Enter your name:<input type="text" id="username"/><br/>
+    
+    <button onclick="myfun()">Click me</button>
+
+  
+</body>
+</html>

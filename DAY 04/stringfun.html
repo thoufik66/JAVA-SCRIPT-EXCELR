@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <script>
+        function show(){
+            let firstname=document.getElementById("firstname").value;
+            let lastname=document.getElementById("lastname").value;
+            let result=document.getElementById("result");
+             
+            let str="Length of firstname"+firstname.length+"<br/>";
+            str +="length of lasttname"+lastname.length+"<br/>";
+            result.innerHTML=str;
+
+        }
+    </script>
+
+
+</head>
+<body>
+
+    Enter firstname:<input type="text" id="firstname">
+    Enter lastname:<input type="text" id="lastname">
+    <button onclick="show">showusername </button>
+    <h3 id="result"></h3>
+    
+</body>
+</html>

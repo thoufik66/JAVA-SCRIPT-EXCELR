@@ -1,0 +1,40 @@
+<html lang="en">
+<head>
+    <title>JavaScript</title>
+    
+</head>
+<body>
+    <h1 id="result">Show Result Here</h1>
+
+    <script>
+        let x= 25;
+        let y= 0; 
+        let result = "x = " + x + ", y = " + y + "<br/><br/>";
+
+        result += "Performing Pre increment and decrement <br/>";
+
+        y= ++x;
+        result += "y = ++x; <br/>";
+        result += "x = " + x + ", y = " + y + "<br/><br/>";
+
+        y = --x;
+        result += "y = --x; <br/>";
+        result += "x = " + x + ", y = " + y + "<br/><br/>";
+
+        result += "Performing Post increment and decrement <br/>";
+
+        y = x++;
+        result += "y = x++; <br/>";
+        result += "x = " + x + ", y = " + y + "<br/><br/>";
+
+        y = x--;
+        result += "y = x--; <br/>";
+        result += "x = " + x + ", y = " + y + "<br/><br/>";
+        
+        document.getElementById("result").innerHTML = result;
+    </script>    
+</body>
+</html>
+
+
+

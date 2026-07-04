@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+
+    <script>
+        function show(){
+            let firstname = document.getElementById("firstname").value;
+            let lastname  = document.getElementById("lastname").value;
+            let result    = document.getElementById("result");
+            let fname=firstname.charAt(0);
+            fname= fname.toUpperCase();
+            fname=fname.concat(".");
+
+
+            let lname=lastname.charAt(0);
+            lname= lname.toUpperCase();
+            lname+=lastname.substring(1,lastname.length);
+
+
+            result.innerHTML = fname+lastname;
+            document.getElementById("result").innerHTML = "Welcome"+result.innerHTML;
+        }
+    </script>
+</head>
+
+<body>
+
+    Enter firstname: <input type="text" id="firstname"><br><br>
+    Enter lastname: <input type="text" id="lastname"><br><br>
+
+    <button onclick="show()">Show Username</button>
+
+    <h3 id="result"></h3>
+    
+</body>
+</html>
